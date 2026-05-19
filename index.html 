@@ -3,10 +3,15 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Mon site Telegram Congo</title>
+  <title>Telegram Au Congo</title>
 </head>
 <body>
-  <h1>Bienvenue sur mon site</h1>
-  <p>Ici je vais expliquer comment acheter des étoiles Telegram et Telegram Premium au Congo.</p>
+  <h1>Telegram Au Congo</h1>
+  <p>Bienvenue sur mon site. Ici tu peux trouver des informations sur les étoiles Telegram et Telegram Premium au Congo.</p>
+
+  <p>
+    <a href="acheter-etoiles-telegram-congo.html">Acheter des étoiles Telegram au Congo</a>
+  </p>
 </body>
 </html>
+
